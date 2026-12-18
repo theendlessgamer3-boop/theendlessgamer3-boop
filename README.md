@@ -1,43 +1,40 @@
 <div align="center">
 
-# Hi there 👋, I'm Austin
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:39FF14&height=170&section=header&text=Austin%20Pacheco&fontColor=FFFFFF&fontSize=46&fontAlignY=34&desc=SignLabz%20%C2%B7%20Web%20%C2%B7%20Apps&descAlignY=56&descSize=16" width="100%" alt="Austin Pacheco" />
 
-<a href="https://austinpacheco.ca">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E4405F&center=true&vCenter=true&width=600&lines=Business+owner+%26+developer+in+Toronto;Founder+of+SignLabz+%F0%9F%96%A8%EF%B8%8F;Building+apps%2C+tools+%26+storefronts;%F0%9F%A5%88+BUSY+Bar+App+Contest+winner" alt="Typing intro" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=Running+SignLabz+out+of+Toronto+%F0%9F%87%A8%F0%9F%87%A6;Building+for+the+web%2C+the+shop+floor+and+your+phone;%F0%9F%A5%88+2nd+place%2C+BUSY+Bar+App+Contest" alt="Intro" />
 
-[![Website](https://img.shields.io/badge/austinpacheco.ca-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://austinpacheco.ca)
-[![SignLabz](https://img.shields.io/badge/signlabz.ca-E4405F?style=for-the-badge&logoColor=white)](https://signlabz.ca)
-[![Instagram](https://img.shields.io/badge/@signlabz-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/signlabz)
-[![TikTok](https://img.shields.io/badge/@signlabz-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://www.tiktok.com/@signlabz)
+<p>
+  <a href="https://austinpacheco.ca"><img src="https://img.shields.io/badge/austinpacheco.ca-0D1117?style=for-the-badge&logo=googlechrome&logoColor=39FF14" alt="austinpacheco.ca" /></a>
+  <a href="https://signlabz.ca"><img src="https://img.shields.io/badge/signlabz.ca-0D1117?style=for-the-badge&logo=shopify&logoColor=39FF14" alt="signlabz.ca" /></a>
+  <a href="https://www.instagram.com/signlabz"><img src="https://img.shields.io/badge/%40signlabz-0D1117?style=for-the-badge&logo=instagram&logoColor=39FF14" alt="@signlabz" /></a>
+  <a href="https://www.tiktok.com/@signlabz"><img src="https://img.shields.io/badge/%40signlabz-0D1117?style=for-the-badge&logo=tiktok&logoColor=39FF14" alt="@signlabz" /></a>
+</p>
 
 </div>
 
----
+## ⚡ About me
 
-I'm a Toronto-based business owner and developer. I own and built [**SignLabz**](https://signlabz.ca), a custom print and sign shop, and I help small businesses with branding, websites and workflow automation.
+I'm Austin. I run [**SignLabz**](https://signlabz.ca), a custom print and sign shop in Toronto, and I build the software, sites and systems behind it. I also help small businesses with branding, websites and workflow automation.
 
 Lately I've been building my own software, from production tools for the shop to side projects I make just to try things out.
 
-Check out my portfolio at [**austinpacheco.ca**](https://austinpacheco.ca), and reach out if you'd like to work together.
+Check out my work at [**austinpacheco.ca**](https://austinpacheco.ca), and reach out if you'd like to work together.
 
 ## 🏆 Awards
 
 <table>
   <tr>
-    <td align="center" width="110">
-      <h1>🥈</h1>
-    </td>
+    <td align="center" width="120"><h1>🥈</h1></td>
     <td>
-      <b>2nd Place, Info &amp; Feeds</b><br/>
-      BUSY Bar App Contest · December 2026<br/>
-      <sub>Awarded for <b>FlyBar</b> ✈️, a BUSY Bar app that shows the planes flying over you in real time.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/%F0%9F%A5%88%202nd%20Place-Info%20%26%20Feeds-C0C0C0?style=for-the-badge&labelColor=555555" alt="2nd Place, Info & Feeds" />
+      <img src="https://img.shields.io/badge/%F0%9F%A5%88%202nd%20Place-Info%20%26%20Feeds-39FF14?style=for-the-badge&labelColor=0D1117" alt="2nd Place, Info &amp; Feeds" /><br/><br/>
+      <b>BUSY Bar App Contest</b> · December 2026<br/>
+      <sub>Awarded for <b>FlyBar</b> ✈️, a BUSY Bar app that shows the planes flying over you in real time.</sub>
     </td>
   </tr>
 </table>
 
-## 🚀 What I'm currently working on
+## 🚀 Currently building
 
 - 🧀 [**Rindabout**](https://rindabout.ca): an iPhone app that learns what cheese you like and picks what to try next, with the reason why. Log tastings in seconds, play daily cheese games and collect a stamp for every country. Built with React Native and Expo, coming soon to the App Store.
 - ✂️ **CuttingLabz**: print-and-cut production software for SignLabz. It's an Electron + React desktop app that lays out jobs, drives vinyl cutters over serial and exports to PDF. A companion Adobe Illustrator plugin sends designs straight from Illustrator.
@@ -52,83 +49,84 @@ Check out my portfolio at [**austinpacheco.ca**](https://austinpacheco.ca), and 
 | 🃏 | [**LearnBJ**](https://learnbj.vercel.app) | An interactive blackjack strategy trainer with odds, practice mode and progress tracking |
 | 💰 | [**Profit Calculator**](https://profit-calculator-khaki.vercel.app) | Work out pricing, costs and margins in seconds |
 
-More on my portfolio at [**austinpacheco.ca/work**](https://austinpacheco.ca/work).
+More at [**austinpacheco.ca/work**](https://austinpacheco.ca/work).
 
-## 🧰 Skills
+## 🧰 Toolbox
 
-The languages, tools and applications I use day to day.
-
-### 💻 Languages & Front-end
-
+#### Code
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,html,css&perline=8" alt="TypeScript, JavaScript, React, Tailwind, HTML, CSS" />
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=39FF14" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=39FF14" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=39FF14" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=39FF14" alt="Tailwind" />
+  <img src="https://img.shields.io/badge/HTML-0D1117?style=for-the-badge&logo=html5&logoColor=39FF14" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnsgfTwvdGV4dD48L3N2Zz4%3D&logoColor=39FF14" alt="CSS" />
 </p>
 
-### 🛒 Websites & E-commerce
-
-Custom-built storefronts like signlabz.ca, plus client sites on whatever platform fits the business.
-
+#### Web & E-commerce
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,vercel,postgres&perline=8" alt="Next.js, Vercel, PostgreSQL" />
+  <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=39FF14" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=39FF14" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Neon-0D1117?style=for-the-badge&logo=neon&logoColor=39FF14" alt="Neon" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=39FF14" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Stripe-0D1117?style=for-the-badge&logo=stripe&logoColor=39FF14" alt="Stripe" />
+  <img src="https://img.shields.io/badge/Shopify-0D1117?style=for-the-badge&logo=shopify&logoColor=39FF14" alt="Shopify" />
+  <img src="https://img.shields.io/badge/Wix-0D1117?style=for-the-badge&logo=wix&logoColor=39FF14" alt="Wix" />
+  <img src="https://img.shields.io/badge/Google%20Business%20Profile-0D1117?style=for-the-badge&logo=google&logoColor=39FF14" alt="Google Business Profile" />
+  <img src="https://img.shields.io/badge/SEO-0D1117?style=for-the-badge&logo=googlesearchconsole&logoColor=39FF14" alt="SEO" />
 </p>
 
-![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black)
-![Stripe](https://img.shields.io/badge/Stripe-533AFD?style=flat-square&logo=stripe&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![Wix](https://img.shields.io/badge/Wix-0C6EFC?style=flat-square&logo=wix&logoColor=white)
-![Custom E-commerce](https://img.shields.io/badge/Custom%20E--commerce-E4405F?style=flat-square&logo=stackblitz&logoColor=white)
-![Google Business](https://img.shields.io/badge/Google%20Business%20Profile-4285F4?style=flat-square&logo=google&logoColor=white)
-![SEO](https://img.shields.io/badge/SEO-47A248?style=flat-square&logo=googlesearchconsole&logoColor=white)
-
-### 📱 Mobile
-
-Cross-platform apps, starting with Rindabout for iPhone.
-
+#### Mobile
 <p>
-  <img src="https://skillicons.dev/icons?i=react,apple&perline=8" alt="React Native, iOS" />
+  <img src="https://img.shields.io/badge/React%20Native-0D1117?style=for-the-badge&logo=react&logoColor=39FF14" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=39FF14" alt="Expo" />
+  <img src="https://img.shields.io/badge/iOS-0D1117?style=for-the-badge&logo=ios&logoColor=39FF14" alt="iOS" />
+  <img src="https://img.shields.io/badge/App%20Store-0D1117?style=for-the-badge&logo=appstore&logoColor=39FF14" alt="App Store" />
 </p>
 
-![Expo](https://img.shields.io/badge/Expo-1C1E24?style=flat-square&logo=expo&logoColor=white)
-![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)
-
-### 🖥️ Desktop & Hardware
-
-Production software that runs the shop floor: driving vinyl cutters directly and connecting them to Illustrator.
-
+#### Desktop & Shop Floor
 <p>
-  <img src="https://skillicons.dev/icons?i=electron,nodejs,windows&perline=8" alt="Electron, Node.js, Windows" />
+  <img src="https://img.shields.io/badge/Electron-0D1117?style=for-the-badge&logo=electron&logoColor=39FF14" alt="Electron" />
+  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=39FF14" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Win32%20API-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM5RkYxNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIxMi41IiB5PSIyIiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjIiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48L3N2Zz4%3D&logoColor=39FF14" alt="Win32 API" />
+  <img src="https://img.shields.io/badge/Serial%20%2F%20USB-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuKMgTwvdGV4dD48L3N2Zz4%3D&logoColor=39FF14" alt="Serial / USB" />
+  <img src="https://img.shields.io/badge/HPGL-0D1117?style=for-the-badge&logo=hp&logoColor=39FF14" alt="HPGL" />
+  <img src="https://img.shields.io/badge/Vinyl%20Cutters-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuKcgjwvdGV4dD48L3N2Zz4%3D&logoColor=39FF14" alt="Vinyl Cutters" />
+  <img src="https://img.shields.io/badge/Adobe%20CEP-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFpPC90ZXh0Pjwvc3ZnPg%3D%3D&logoColor=39FF14" alt="Adobe CEP" />
+  <img src="https://img.shields.io/badge/BUSY%20Bar%20SDK-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkI8L3RleHQ%2BPC9zdmc%2B&logoColor=39FF14" alt="BUSY Bar SDK" />
 </p>
 
-![Win32 API](https://img.shields.io/badge/Win32%20API%20(FFI)-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Serial / USB](https://img.shields.io/badge/Serial%20%2F%20USB-2C3E50?style=flat-square&logo=usb&logoColor=white)
-![HPGL](https://img.shields.io/badge/HPGL-555555?style=flat-square&logo=hp&logoColor=white)
-![Vinyl Cutters](https://img.shields.io/badge/Vinyl%20Cutters%20(GCC%20%7C%20Roland)-B22222?style=flat-square)
-![Adobe CEP](https://img.shields.io/badge/Adobe%20CEP%20%2F%20ExtendScript-FF0000?style=flat-square&logo=adobe&logoColor=white)
-![pdf-lib](https://img.shields.io/badge/pdf--lib-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white)
-![BUSY Bar SDK](https://img.shields.io/badge/BUSY%20Bar%20SDK-111111?style=flat-square)
-
-### 🎨 Design & Print
-
+#### Adobe Creative Suite
 <p>
-  <img src="https://skillicons.dev/icons?i=ai&perline=8" alt="Adobe Illustrator" />
+  <img src="https://img.shields.io/badge/Photoshop-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBzPC90ZXh0Pjwvc3ZnPg%3D%3D&logoColor=39FF14" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/Lightroom-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkxyPC90ZXh0Pjwvc3ZnPg%3D%3D&logoColor=39FF14" alt="Lightroom" />
+  <img src="https://img.shields.io/badge/Premiere%20Pro-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlByPC90ZXh0Pjwvc3ZnPg%3D%3D&logoColor=39FF14" alt="Premiere Pro" />
+  <img src="https://img.shields.io/badge/After%20Effects-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFlPC90ZXh0Pjwvc3ZnPg%3D%3D&logoColor=39FF14" alt="After Effects" />
+  <img src="https://img.shields.io/badge/Illustrator-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFpPC90ZXh0Pjwvc3ZnPg%3D%3D&logoColor=39FF14" alt="Illustrator" />
+  <img src="https://img.shields.io/badge/InDesign-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPklkPC90ZXh0Pjwvc3ZnPg%3D%3D&logoColor=39FF14" alt="InDesign" />
 </p>
 
-![3D Printing](https://img.shields.io/badge/3D%20Printing-F7931E?style=flat-square&logo=prusa3d&logoColor=white)
-![Laser Engraving](https://img.shields.io/badge/Laser%20Engraving-B22222?style=flat-square)
-
-### ⚙️ Build, Testing & Workflow
-
+#### Fabrication
 <p>
-  <img src="https://skillicons.dev/icons?i=vite,vitest,git,github&perline=8" alt="Vite, Vitest, Git, GitHub" />
+  <img src="https://img.shields.io/badge/3D%20Printing-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjNEPC90ZXh0Pjwvc3ZnPg%3D%3D&logoColor=39FF14" alt="3D Printing" />
+  <img src="https://img.shields.io/badge/Laser%20Engraving-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlGRjE0IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuMyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzOUZGMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuKcpjwvdGV4dD48L3N2Zz4%3D&logoColor=39FF14" alt="Laser Engraving" />
 </p>
 
-### 🤖 AI
+#### Platforms
+<p>
+  <img src="https://img.shields.io/badge/Windows-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM5RkYxNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIxMi41IiB5PSIyIiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjIiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48L3N2Zz4%3D&logoColor=39FF14" alt="Windows" />
+  <img src="https://img.shields.io/badge/macOS-0D1117?style=for-the-badge&logo=apple&logoColor=39FF14" alt="macOS" />
+  <img src="https://img.shields.io/badge/iOS-0D1117?style=for-the-badge&logo=ios&logoColor=39FF14" alt="iOS" />
+</p>
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-191919?style=for-the-badge&logo=claude&logoColor=D97757)
+#### Workflow & AI
+<p>
+  <img src="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=39FF14" alt="Vite" />
+  <img src="https://img.shields.io/badge/Vitest-0D1117?style=for-the-badge&logo=vitest&logoColor=39FF14" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=39FF14" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Claude-0D1117?style=for-the-badge&logo=claude&logoColor=39FF14" alt="Claude" />
+  <img src="https://img.shields.io/badge/Claude%20Code-0D1117?style=for-the-badge&logo=claude&logoColor=39FF14" alt="Claude Code" />
+</p>
 
----
-
-<div align="center">
-  <sub>Built in Toronto 🇨🇦 · Let's make something together at <a href="https://austinpacheco.ca">austinpacheco.ca</a></sub>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,100:0D1117&height=110&section=footer" width="100%" alt="" />
