@@ -21,16 +21,25 @@ Check out my work at [**austinpacheco.ca**](https://austinpacheco.ca), and reach
 
 ## Awards
 
+<a href="https://apps.busy.app/apps/app.endlesspc.flybar"><img src="assets/award-2nd-place.svg" width="440" alt="2nd Place, Info &amp; Feeds, BUSY JS Apps Contest" /></a>
+
+**2nd place, Info & Feeds** · [BUSY JS Apps Contest](https://busy.app/pages/js-apps-contest) · December 2026<br/>
+Awarded for **FlyBar** ✈️, a BUSY Bar app that shows the planes flying over you in real time.
+
+### FlyBar on the BUSY Bar
+
 <table>
   <tr>
-    <td align="center" width="120"><h1>🥈</h1></td>
-    <td>
-      <img src="assets/award-2nd-place.svg" alt="2nd Place, Info &amp; Feeds" /><br/><br/>
-      <b>BUSY Bar App Contest</b> · December 2026<br/>
-      <sub>Awarded for <b>FlyBar</b> ✈️, a BUSY Bar app that shows the planes flying over you in real time.</sub>
-    </td>
+    <td><img src="assets/flybar-scanning.svg" alt="FlyBar scanning the sky" /></td>
+    <td><img src="assets/flybar-ewr-rsw.svg" alt="FlyBar showing United EWR to RSW, look up" /></td>
+  </tr>
+  <tr>
+    <td><img src="assets/flybar-tpa-yul.svg" alt="FlyBar showing Air Canada TPA to YUL, landing" /></td>
+    <td><img src="assets/flybar-rya219.svg" alt="FlyBar showing Ryanair RYA219, look southwest low" /></td>
   </tr>
 </table>
+
+[**Get FlyBar on the BUSY Apps Catalog →**](https://apps.busy.app/apps/app.endlesspc.flybar)
 
 ## Currently building
 
@@ -42,7 +51,7 @@ Check out my work at [**austinpacheco.ca**](https://austinpacheco.ca), and reach
 
 | | Project | What it does |
 |:-:|:--|:--|
-| ✈️ | **FlyBar** 🥈 | A BUSY Bar app that shows the planes flying over you right now, with the airline, route, aircraft, and whether each one is climbing or descending. **2nd place, Info & Feeds, BUSY Bar App Contest.** |
+| ✈️ | [**FlyBar**](https://apps.busy.app/apps/app.endlesspc.flybar) 🥈 | A BUSY Bar app that shows the planes flying over you right now, with the airline, route, aircraft, and whether each one is climbing or descending. **2nd place, Info & Feeds, BUSY JS Apps Contest.** |
 | 🖨️ | [**SignLabz**](https://signlabz.ca) | My print shop's custom-built online store, with a sticker builder, online ordering and Canada-wide shipping |
 | 🃏 | [**LearnBJ**](https://learnbj.vercel.app) | An interactive blackjack strategy trainer with odds, practice mode and progress tracking |
 | 💰 | [**Profit Calculator**](https://profit-calculator-khaki.vercel.app) | Work out pricing, costs and margins in seconds |
